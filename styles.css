@@ -1,0 +1,325 @@
+:root{
+    --text-color: #1a1c20;
+    --background-color: #FAF7F3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html{
+    /* to scroll smoothly */
+    scroll-behavior: smooth; 
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    padding-top: 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+a{
+    text-decoration: none ;
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    height: 70px;
+    align-items: center;
+    background-color: #F0E4D3;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+}   
+
+nav .left a{
+    color: var(--text-color);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+nav .right a{
+    color: var(--text-color);
+    margin: 0 10px;
+}
+
+nav .right a:last-child{
+    color: var(--background-color);
+    background-color: #D9A299;
+    padding: 5px 15px;
+    border-radius: 5px;
+
+}
+
+nav .right a span{
+    /* adds some spacing between the icon and the text */
+    margin-left: 5px;
+}
+
+/* Section1 */
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    margin: 50px 0;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 100px;
+}
+
+.hero-section .text{
+    flex: 5;
+}
+.hero-section .text h2{
+    font-size: 45px;
+    
+}
+
+.hero-section .text img {
+    width: 20px;          
+    height: auto;         
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 5px;      
+}
+
+.hero-section .text a{
+    color: var(--text-color);
+}
+
+
+.hero-section .headshot{
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+
+.hero-section .headshot img{
+    border-radius: 50%;
+    width: 300px;
+}
+
+/* Section2: Skills*/
+.skills-section{
+    padding: 0 50px;
+    margin-bottom: 100px;
+
+}
+
+.skills-section h2{
+    text-align: center;
+    font-size: 35px;
+}
+
+.skills-section .text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.skills-section .cells{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
+.skills-section .cells .cell{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    padding: 10px 20 px;
+    margin: 10px;
+    border: 1.5px solid #DCC5B2;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.skills-section .cells .cell img{
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+
+}
+
+.skills-section .cells .cell span{
+    font-size: 18px;
+}
+
+/* Section3 - Projects */
+
+.projects-section{
+    padding: 0 50px;
+    margin-bottom: 100px;
+
+}
+
+.projects-section h2{
+    text-align: center;
+    font-size: 35px;
+}
+
+.projects-section .cells{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+    
+}
+
+.projects-section .cells .cell{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20 px; 
+    padding: 0 30px;
+    margin: 10px;
+    border: 2px solid #DCC5B2;
+    border-radius: 10px;
+    gap: 10px;
+    background-color: #F0E4D3; 
+
+}
+
+.projects-section .cells .cell h3{
+    font-size: 20px;
+}
+
+.projects-section .cells .cell .todo-img{
+    /* object-fit: contain; */
+    width: 530px;
+    height: 300px;
+}
+
+
+.projects-section .cells .cell img{
+    
+    object-fit: contain;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.projects-section .cells .cell .terminal-img{
+    /* object-fit: contain; */
+    width: 300px;
+    height: 300px;
+    border-radius: 5px;
+}
+
+.projects-section .cells .cell .span{
+    padding: 0 20px;
+}
+
+/* Section4 - Contact */
+.contact-section{
+    padding: 0 50px;
+    padding-bottom: 100px;
+    background-color: #D9A299;
+}
+
+
+.contact-section a{
+    color: var(--text-color);
+}
+
+.contact-section h2{
+    font-size: 35px;
+    padding: 20px 0;
+}
+
+
+@media(max-width: 850px){
+    /* Section1 */
+    .hero-section .text h2{
+        font-size: 35px;
+
+    }
+
+    /* Section3 - Projects */
+    .projects-section .cells .cell{
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 740px){
+    /* Section1 */
+    .hero-section{
+        flex-direction: column-reverse;
+    }
+
+    /* Section4 - Contact */
+    .contact-section .group{
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 600px){
+    /* NAVBAR */
+    nav{
+        padding: 0 20px;
+
+    }
+    nav .right a{
+        font-size: 22px;
+    }
+
+    nav .right a span{
+        display: none;
+    }
+    nav .right a:last-child{
+        background-color: #F0E4D3;
+        color: var(--text-color);
+        padding: 0;
+    }
+
+    /* Section1 */
+    .hero-section{
+        padding: 0 20px;
+    }
+
+    .hero-section .text h2{
+        font-size: 30px;
+    }
+
+    /* Section2- Skills */
+    .skills-section{
+        padding: 0 20px;
+
+    }
+
+    .skills-section .cells .cell span{
+        font-size: 16px;
+    }
+
+    /* section3 projects */
+    .projects-section{
+        padding: 0 20px;
+    
+    }
+    .projects-section .cells .cell {
+        padding: 5px;
+
+    }
+
+    .projects-section .cells .cell img{
+        width: 200px;
+    }
+
+    /* Section4 - Contact */
+    .contact-section{
+        padding: 0 20px;
+        padding-bottom: 100px;
+    }
+
+}
